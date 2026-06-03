@@ -1,0 +1,10 @@
+public class PrimeAlgorithm {
+public static boolean isPrime(int number) {
+if (number <= 1) return false;
+// Optimization: Stop validation at the square root
+for (int i = 2; i * i <= number; i++) {
+if (number % i == 0) return false; // Splits evenly, not prime
+        }
+return true;
+    }
+}
