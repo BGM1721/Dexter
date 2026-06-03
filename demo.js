@@ -1,2 +1,2 @@
 let a=[5, 10, 15];
-console.log(a);
+console.log(a);gi
